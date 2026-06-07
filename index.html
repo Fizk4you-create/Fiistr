@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIZK4YOU STORE</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background:#1e293b;
+}
+
+header h1{
+    margin:0;
+    color:#00ff88;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    margin:15px 0;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,255,136,.3);
+}
+
+.card h3{
+    margin-top:0;
+    color:#00ff88;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#00ff88;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.8;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>FIZK4YOU STORE</h1>
+    <p>Jual Berbagai Produk & Jasa Digital</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Akun Free Fire</h3>
+        <p>Berbagai pilihan akun FF.</p>
+        <button onclick="beli('Akun Free Fire')">Beli Sekarang</button>
+    </div>
+
+    <div class="card">
+        <h3>Jasa Pembuatan Website</h3>
+        <p>Landing page, toko online, portfolio, dan lainnya.</p>
+        <button onclick="beli('Jasa Pembuatan Website')">Pesan Sekarang</button>
+    </div>
+
+    <div class="card">
+        <h3>Jasa Pembuatan Aplikasi</h3>
+        <p>Aplikasi Android, Web App, dan sistem custom.</p>
+        <button onclick="beli('Jasa Pembuatan Aplikasi')">Pesan Sekarang</button>
+    </div>
+
+    <div class="card">
+        <h3>Jasa Digital Lainnya</h3>
+        <p>Hubungi admin untuk layanan lainnya.</p>
+        <button onclick="beli('Jasa Digital Lainnya')">Hubungi Admin</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>Telegram: @fizk4you</p>
+</footer>
+
+<script>
+function beli(produk){
+    const pesan =
+    "Halo Admin FIZK4YOU,%0ASaya ingin membeli:%0A%0A" +
+    produk;
+
+    window.open(
+        "https://t.me/fizk4you?text=" + pesan,
+        "_blank"
+    );
+}
+</script>
+
+</body>
+</html>
